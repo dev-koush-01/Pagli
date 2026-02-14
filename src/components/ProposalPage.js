@@ -30,7 +30,7 @@ function ProposalPage({ onYes }) {
             You've Made Me The Happiest! 🎉
           </h1>
           <p className="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed">
-            I can't wait to spend every moment with you. You are my greatest adventure, my sweetest dream, and my forever valentine.
+            You are my greatest friend, my sweetest dream, and my forever valentine. And I will be forever your hater 😎
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <div className="text-5xl animate-bounce">💝</div>
@@ -53,31 +53,31 @@ function ProposalPage({ onYes }) {
           <div className="text-center mb-8">
             <div className="inline-block text-4xl md:text-5xl mb-4 float">💌</div>
             <h2 className="text-3xl md:text-4xl font-bold text-rose-600 mb-4">
-              You Complete Me
+              You are the Friend I've Always Wanted
             </h2>
             <p className="text-gray-500 italic">A Message For You</p>
           </div>
 
           <div className="border-t-2 border-b-2 border-rose-200 py-8 mb-8">
             <p className="text-gray-700 text-base md:text-lg leading-relaxed mb-6">
-              <span className="font-semibold text-rose-600">My Dearest Love,</span>
+              <span className="font-semibold text-rose-600">Dear bestie,</span>
             </p>
 
             <p className="text-gray-700 text-base md:text-lg leading-relaxed mb-6">
-              Every answer you chose reminded me of why I fell in love with you. Your kindness, your laughter, the way you light up every room you walk into - you are my everything.
+              To be honest, mai pehle he ye tujhse puchna chahta tha par kehne se bohot dar raha tha but aaj tune waise he meko bohot daraya hai 😂 to mai puch he leta hu bina dare
             </p>
 
             <p className="text-gray-700 text-base md:text-lg leading-relaxed mb-8">
-              This Valentine's Day, I want you to know that my love for you grows stronger with each passing day. You are my best friend, my soulmate, and the greatest gift life has given me.
+              I really wanted to tell you that I am Batman 😎 and I would hate if you accept being my valentine this year
             </p>
 
             <p className="text-xl md:text-2xl font-italic text-rose-500 text-center mb-6">
-              I love you more than words could ever express.
+              I hate you more than words could ever express.
             </p>
 
             <p className="text-right text-gray-700 text-lg">
-              <span className="block">Forever Yours,</span>
-              <span className="block font-bold text-rose-600 mt-2">Laddu 💕</span>
+              <span className="block">Forever Your hater,</span>
+              <span className="block font-bold text-rose-600 mt-2">Koushik</span>
             </p>
           </div>
 

@@ -13,7 +13,7 @@ function HomePage({ onBeginJourney }) {
 
         {/* Main Title */}
         <h1 className="text-5xl md:text-7xl font-bold text-rose-600 mb-4 slide-up">
-          My Dearest Love
+          My Dearest Bestie
         </h1>
 
         {/* Subtitle */}
@@ -49,7 +49,7 @@ function HomePage({ onBeginJourney }) {
 
         {/* Footer message */}
         <p className="text-sm md:text-base text-gray-600 italic slide-up" style={{ animationDelay: '0.4s' }}>
-          With all my love, forever and always 💕
+          With all my friendship, forever and always 💕
         </p>
       </div>
     </div>
